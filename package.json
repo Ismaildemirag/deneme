@@ -1,0 +1,12 @@
+{
+  "name": "party-game",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["shared", "frontend", "server"],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:frontend": "npm run dev -w frontend",
+    "build": "npm run build -w shared && npm run build -w frontend && npm run build -w server",
+    "typecheck": "npm run typecheck -w shared && npm run typecheck -w frontend && npm run typecheck -w server"
+  }
+}
